@@ -29,7 +29,6 @@
 - 🌍 Passionate about solving **real local problems** through technology
 - 💬 I love clean code, thoughtful UX, and real-time systems
 - 📬 Reach me at **hiruvindajayashanka2001@gmail.com**
-
 <br/>
 
 ---
