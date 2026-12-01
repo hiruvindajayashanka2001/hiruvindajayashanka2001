@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 3rd year **Software Engineering** student at **SLIIT**, Sri Lanka
+- 🎓 4th year **Software Engineering** student at **SLIIT**, Sri Lanka
 - 🔨 Currently looking for internship
 - 🌍 Passionate about solving **real local problems** through technology
 - 💬 I love clean code, thoughtful UX, and real-time systems
